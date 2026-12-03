@@ -86,6 +86,48 @@
     "at": "2026-12-01"
    },
    "pcver": "1.1.0"
+  },
+  {
+   "slug": "voicenotes",
+   "name": "المفكرة الصوتية",
+   "emoji": "🎙️",
+   "hue": 320,
+   "tag": "مفكرة بتكتب بصوتك بالعربي المصري: حوّل كلامك لنص، ورتّبه كفكرة أو قصيدة.",
+   "ver": "1.2",
+   "apk": {
+    "id": "1R0Ds0QfyHWTREMdn3gnAlzDNguoYQ-_F",
+    "file": "VoiceNotes-v1.2.apk",
+    "mb": 0,
+    "at": "2026-11-30"
+   },
+   "pc": {
+    "id": "1_o2MSHYqrbZVjXgA4O5z8o0toA04goOH",
+    "file": "VoiceNotes-PC.zip",
+    "mb": 0,
+    "at": "2026-11-30"
+   },
+   "pcver": "1.2"
+  },
+  {
+   "slug": "calc",
+   "name": "حاسبة أحمد",
+   "emoji": "🧮",
+   "hue": 45,
+   "tag": "آلة حاسبة سريعة بالعربي: عمليات يومية ونسب مئوية، وتاريخ لآخر حساباتك.",
+   "ver": "1.0.0",
+   "apk": {
+    "id": "1y_ASiUYb14YkB6AQvFDFjdRsayYAkFYT",
+    "file": "Ahmed-Calc-1.0.0.apk",
+    "mb": 0,
+    "at": "2026-12-01"
+   },
+   "pc": {
+    "id": "16cfgf5HAP98z1fmUe2lvlzYa9VIEm8Hu",
+    "file": "Ahmed-Calc-PC-1.0.0.zip",
+    "mb": 0,
+    "at": "2026-12-01"
+   },
+   "pcver": "1.0.0"
   }
  ]
 }
