@@ -8,13 +8,19 @@
    "hue": 350,
    "tag": "80 محطة راديو مصرية وعربية وعالمية + تلفزيون مصري لايف. مفضلة، مؤقت نوم، وتحكم من سماعة الطارة.",
    "ver": "1.3.1",
-   "apk": { "id": "1HGvQzx7CHVEVFAsNNJ2UTWQGBVZPZctN", "file": "FigoRadioTV-1.3.1.apk", "mb": 0.3, "at": "2026-12-03" },
-   "pc": { "id": "1UtarF2oD64G2j1DogHG4sXDjiIXYs-Ad", "file": "FigoRadioTV-Windows-1.2.0.zip", "mb": 0.1, "at": "2026-12-02" },
-   "pcver": "1.2.0",
-   "shots": [
-    { "s": "radio-phone.png", "t": "على الموبايل" },
-    { "s": "radio-pc.png", "t": "على الكمبيوتر" }
-   ]
+   "apk": {
+    "id": "1HGvQzx7CHVEVFAsNNJ2UTWQGBVZPZctN",
+    "file": "FigoRadioTV-1.3.1.apk",
+    "mb": 0.3,
+    "at": "2026-12-03"
+   },
+   "pc": {
+    "id": "1UtarF2oD64G2j1DogHG4sXDjiIXYs-Ad",
+    "file": "FigoRadioTV-Windows-1.2.0.zip",
+    "mb": 0.1,
+    "at": "2026-12-02"
+   },
+   "pcver": "1.2.0"
   },
   {
    "slug": "ringtone",
@@ -23,13 +29,19 @@
    "hue": 280,
    "tag": "اقطع أغنية أو صوت من فيديو واعملها نغمة: بداية ونهاية بدقة، إكولايزر، تدريج دخول وخروج، وتصدير MP3.",
    "ver": "1.1",
-   "apk": { "id": "1m8RNsoffykdQhiJXxrrMi7MVmhJu5QOw", "file": "Ringtone-Ahmed-1.1.apk", "mb": 0.1, "at": "2026-12-02" },
-   "pc": { "id": "1nDvVhHvNClgJAwB1uzdSSbWvvj6n3DFK", "file": "Ringtone-Ahmed-Windows-1.1.zip", "mb": 0.1, "at": "2026-12-02" },
-   "pcver": "1.1",
-   "shots": [
-    { "s": "ring-phone.png", "t": "على الموبايل" },
-    { "s": "ring-pc.png", "t": "على الكمبيوتر" }
-   ]
+   "apk": {
+    "id": "1m8RNsoffykdQhiJXxrrMi7MVmhJu5QOw",
+    "file": "Ringtone-Ahmed-1.1.apk",
+    "mb": 0.1,
+    "at": "2026-12-02"
+   },
+   "pc": {
+    "id": "1nDvVhHvNClgJAwB1uzdSSbWvvj6n3DFK",
+    "file": "Ringtone-Ahmed-Windows-1.1.zip",
+    "mb": 0.1,
+    "at": "2026-12-02"
+   },
+   "pcver": "1.1"
   },
   {
    "slug": "muzika",
@@ -38,8 +50,19 @@
    "hue": 200,
    "tag": "مشغل موسيقى وقرآن كامل: مكتبة أغانيك، إكولايزر حقيقي، وضع قيادة وودجت، تبويب فيديو، وقرآن بصوت إدريس أبكر والمعيقلي.",
    "ver": "1.25",
-   "apk": { "id": "14l2JHj8WLaqMO8oU9tFDrYsdHXRbi-hW", "file": "Muzika-1.25.apk", "mb": 5.6, "at": "2026-11-28" },
-   "pc": { "id": "1yxpHVLDR2SRi3rswyQ0Jjytt2TEtGKQJ", "folder": true, "file": "muzika-pc-1.6.7z", "mb": 64, "at": "2026-12-03" },
+   "apk": {
+    "id": "14l2JHj8WLaqMO8oU9tFDrYsdHXRbi-hW",
+    "file": "Muzika-1.25.apk",
+    "mb": 5.6,
+    "at": "2026-11-28"
+   },
+   "pc": {
+    "id": "1yxpHVLDR2SRi3rswyQ0Jjytt2TEtGKQJ",
+    "folder": true,
+    "file": "muzika-pc-1.6.7z",
+    "mb": 64,
+    "at": "2026-12-03"
+   },
    "pcver": "1.6",
    "note": "نسخة الكمبيوتر 3 أجزاء (64 ميجا): نزّلهم كلهم في نفس الفولدر، افتح الجزء الأول (001) ببرنامج 7-Zip، فك الضغط وشغّل install.bat."
   }
